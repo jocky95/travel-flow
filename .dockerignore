@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+.env
+.env.*
+!.env.production.example
+.pytest_cache
+.mypy_cache
